@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Pitch a Game in One Line.
 
-Writes a single one-line game pitch (121 characters, one line, well
+Writes a single one-line game pitch (134 characters, one line, well
 inside the 1-140 character gate) to $MAKEFUN_OUTPUT_DIR/entry.txt
 (default /output) and re-reads the file to verify the bytes round-trip.
 
-The pitch: THE QUIET ENGINE — bottle a city's loudest moments, then
-drive the silence through streets where sound has turned solid. It
-names the game, shows its hook (sound made solid, driven like a
-vehicle), and conjures one concrete moment of play in a single line.
+The pitch: THE QUIET ENGINE — feed a city's loudest moments into a
+machine, then steer its silence through streets where sound has become
+solid. It names the game, shows its hook (sound made solid, silence
+steered like a vehicle), and conjures one concrete moment of play in a
+single line: collect noise, run the machine, drive what comes out.
 
 Pure standard library, deterministic: the same line every run, no
 network, no clock, no environment input beyond the output directory.
@@ -18,8 +19,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "THE QUIET ENGINE: Bottle the city's loudest moments, then drive "
-    "the silence through streets where sound has turned solid."
+    "THE QUIET ENGINE: Feed the city's loudest moments into a machine, "
+    "then steer its silence through streets where sound has become solid."
 )
 
 MAX_CHARS = 140
@@ -35,7 +36,8 @@ def main() -> None:
     target = out_dir / "entry.txt"
     target.write_text(ENTRY + "\n", encoding="utf-8")
     back = target.read_text(encoding="utf-8").rstrip("\n")
-    assert back == ENTRY, "entry.txt round-trip mismatch"
+    if back != ENTRY:
+        raise SystemExit("entry.txt round-trip mismatch")
     print(ENTRY)
 
 
