@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/yzrzlrizal-blip/makefun-pitch-a-game-01/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 [![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/yzrzlrizal-blip/makefun-pitch-a-game-01/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 
-One line, 134 characters, pitching an original game idea to a publisher: THE QUIET ENGINE — bottle a city's loudest moments, then drive the silence through streets where sound has turned solid.
+One line, 134 characters, pitching an original game idea to a publisher: THE QUIET ENGINE — feed a city's loudest moments into a machine, then steer its silence through streets where sound has become solid.
 
 ## Run it
 
